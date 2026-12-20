@@ -1,27 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T03:58:04.242Z",
+  "updatedAt": "2026-12-20T06:08:43.442Z",
   "cells": {
     "arabic/5-1/0": true,
     "arabic/5-2/0": true,
     "arabic/5-3/0": true,
     "arabic/5-2/1": true,
     "arabic/5-3/1": true,
-    "arabic/5-3/2": true,
-    "math/5-1/0": true,
-    "math/5-2/0": true,
-    "math/5-3/0": true,
-    "math/5-4/0": true,
-    "math/5-6/0": true,
-    "math/5-5/0": true,
-    "math/5-7/0": true,
-    "math/5-8/0": true,
-    "math/5-10/0": true,
-    "math/6-5/0": true,
-    "math/6-8/0": true,
-    "math/6-2/0": true,
-    "math/8-3/0": true,
-    "math/7-7/0": true,
-    "math/7-4/0": true
+    "arabic/5-3/2": true
   }
 }
