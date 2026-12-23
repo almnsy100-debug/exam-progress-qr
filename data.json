@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T05:21:47.968Z",
+  "updatedAt": "2026-12-23T04:34:42.612Z",
   "cells": {
     "arabic/5-1/0": true,
     "arabic/5-2/0": true,
@@ -79,6 +79,15 @@
     "math/8-8/0": true,
     "math/8-8/1": true,
     "math/8-9/1": true,
-    "math/8-9/0": true
+    "math/8-9/0": true,
+    "math/8-1/2": true,
+    "math/8-2/2": true,
+    "math/8-3/2": true,
+    "math/8-4/2": true,
+    "math/8-5/2": true,
+    "math/8-6/2": true,
+    "math/8-7/2": true,
+    "math/8-8/2": true,
+    "math/8-9/2": true
   }
 }
