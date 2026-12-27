@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T03:21:15.284Z",
+  "updatedAt": "2026-12-27T03:21:41.262Z",
   "cells": {
     "arabic/5-1/0": true,
     "arabic/5-2/0": true,
@@ -284,6 +284,24 @@
     "islamic/5-4/0": true,
     "islamic/5-4/1": true,
     "islamic/5-5/0": true,
-    "islamic/5-5/1": true
+    "islamic/5-5/1": true,
+    "islamic/7-1/0": true,
+    "islamic/7-1/1": true,
+    "islamic/7-2/0": true,
+    "islamic/7-2/1": true,
+    "islamic/7-3/0": true,
+    "islamic/7-4/0": true,
+    "islamic/7-4/1": true,
+    "islamic/7-3/1": true,
+    "islamic/7-5/1": true,
+    "islamic/7-5/0": true,
+    "islamic/7-6/0": true,
+    "islamic/7-6/1": true,
+    "islamic/7-7/1": true,
+    "islamic/7-7/0": true,
+    "islamic/7-8/1": true,
+    "islamic/7-8/0": true,
+    "islamic/7-9/1": true,
+    "islamic/7-9/0": true
   }
 }
